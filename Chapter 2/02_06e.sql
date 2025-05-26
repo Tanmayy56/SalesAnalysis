@@ -8,5 +8,5 @@ SUM(TotalDue) as TotalAmount
 FROM Orders
 LEFT OUTER JOIN OrderItem
 ON Orders.OrderID = OrderItem.OrderID
-GROUP BY MonthName, OrderYear
+GROUP BY  OrderYear ,MonthName
 ORDER BY OrderYear, MONTH(CreationDate);
